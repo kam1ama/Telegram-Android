@@ -42,7 +42,7 @@ CMD mkdir -p /home/source/TMessagesProj/build/outputs/apk && \
     cd /home/gradle && \
     gradle --parallel -Pmoggram.disableGoogleServices=true -Pmoggram.disableHuaweiAgConnect=true \
         :TMessagesProj_App:bundleBundleAfatRelease \
-        :TMessagesProj_AppStandalone:assembleAfatStandalone \
+        :TMessagesProj_AppStandalone:assembleAfatStandalone --stacktrace && \
     cp -R /home/gradle/TMessagesProj_AppStandalone/build/outputs/apk/. /home/source/TMessagesProj/build/outputs/apk && \
     cp -R /home/gradle/TMessagesProj_App/build/outputs/bundle/. /home/source/TMessagesProj/build/outputs/bundle && \
     cp -R /home/gradle/TMessagesProj_App/build/outputs/mapping/. /home/source/TMessagesProj/build/outputs/mapping/TMessagesProj_App && \
