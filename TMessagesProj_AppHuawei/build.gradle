@@ -1,5 +1,7 @@
 apply plugin: 'com.android.application'
-apply plugin: 'com.huawei.agconnect'
+if (!project.hasProperty('moggram.disableHuaweiAgConnect') || !project.property('moggram.disableHuaweiAgConnect').toString().toBoolean()) {
+    apply plugin: 'com.huawei.agconnect'
+}
 apply plugin: 'org.telegram.build-app-plugin'
 
 repositories {
