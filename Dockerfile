@@ -40,7 +40,7 @@ CMD mkdir -p /home/source/TMessagesProj/build/outputs/apk && \
              /home/source/TMessagesProj/build/outputs/mapping/TMessagesProj_AppStandalone && \
     cp -R /home/source/. /home/gradle && \
     cd /home/gradle && \
-    gradle --parallel -Pmoggram.disableGoogleServices=true -Pmoggram.disableHuaweiAgConnect=true \
+    gradle --parallel -Pmoggram.disableGoogleServices=true -Pmoggram.disableHuaweiAgConnect=true -PMOGGRAM_API_ID="${MOGGRAM_API_ID:-0}" -PMOGGRAM_API_HASH="${MOGGRAM_API_HASH:-}" \
         :TMessagesProj_App:bundleBundleAfatRelease \
         :TMessagesProj_AppStandalone:assembleAfatStandalone --stacktrace && \
     cp -R /home/gradle/TMessagesProj_AppStandalone/build/outputs/apk/. /home/source/TMessagesProj/build/outputs/apk && \
