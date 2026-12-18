@@ -156,6 +156,12 @@ android {
     }
 
     defaultConfig {
+        // MOGGRAM API credentials are injected by CI via Gradle project properties.
+        def moggramApiId = (project.findProperty("MOGGRAM_API_ID") ?: "0").toString()
+        def moggramApiHash = (project.findProperty("MOGGRAM_API_HASH") ?: "").toString()
+        buildConfigField "int", "MOGGRAM_API_ID", moggramApiId
+        buildConfigField "String", "MOGGRAM_API_HASH", "\"${moggramApiHash}\""
+
         minSdk 23
 
         vectorDrawables.generatedDensities = ['mdpi', 'hdpi', 'xhdpi', 'xxhdpi']
