@@ -5325,7 +5325,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
         if (inPreviewMode) {
             final TLRPC.User currentUser = getUserConfig().getCurrentUser();
             avatarContainer = new ChatAvatarContainer(actionBar.getContext(), null, false, resourceProvider);
-            avatarContainer.setTitle(UserObject.getUserName(currentUser));
+            avatarContainer.setTitle(getString(R.string.AppName));
             avatarContainer.setSubtitle(LocaleController.formatUserStatus(currentAccount, currentUser));
             avatarContainer.setUserAvatar(currentUser, true);
             avatarContainer.setOccupyStatusBar(false);
