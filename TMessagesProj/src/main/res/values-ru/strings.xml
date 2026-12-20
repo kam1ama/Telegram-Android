@@ -264,4 +264,11 @@
     <string name="RemindTodayAt">\'Отправить сегодня в\' HH:mm</string>
     <string name="RemindDayAt">\'Отправить\' d MMM \'в\' HH:mm</string>
     <string name="RemindDayYearAt">\'Напомнить\' d MMM yyyy \'в\' HH:mm</string>
+    <string name="MoggramPremium">MOGGRAM Premium</string>
+    <string name="MoggramStars">Звёзды MOGGRAM</string>
+    <string name="MoggramBusiness">MOGGRAM для бизнеса</string>
+    <string name="MoggramGifts">Подарки MOGGRAM</string>
+    <string name="MoggramHelp">Помощь MOGGRAM</string>
+    <string name="MoggramFeatures">Возможности MOGGRAM</string>
+    <string name="MoggramPrivacy">Политика конфиденциальности</string>
 </resources>
